@@ -1,0 +1,2 @@
+# ZYWind-SystemInstall-Backup-ver4-Windows
+由竹影清风开发的WinPE环境下的系统一键备份还原工具，可以安装和备份Windows系统，使用易语言开发，本软件是为竹影清风PE打造的专属系统备份还原工具
